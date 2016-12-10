@@ -2,6 +2,15 @@
 
 When the URL `http://www.example.com/mycontroller/myaction` is entered in the address bar, LightPHP will look for a controller by name `MycontrollerController` having a method `getMyaction`.
 
+## Directory structure
+    app
+        config
+        controllers
+    public
+        index.php
+    vendor
+    composer.json
+
 ## Output format
 
 ### Success
